@@ -1,0 +1,52 @@
+* Conceito Mobile First:
+	Programar pensando prioritariamente na visualização via celular
+	*Maioria dos acessos atuais é através do cell;
+-----------------------------------------------------------
+ 
+A = B
+-> ATRIBUINDO
+
+A == B
+-> COMPARANDO (Exatamente igual)
+
+o "enter" de identação é um \n
+
+
+teste no portugol web
+
+programa {
+  funcao inicio() {
+      real nota1, nota2, nota3, nota4, media 
+
+            escreva("Olá! Insira a primeira nota: ")
+                leia(nota1)
+
+            escreva("Insira a segunda nota: ")
+                leia(nota2)
+
+            escreva("Insira a terceira nota: ")
+                leia(nota3)
+
+            escreva("Insira a segunda nota: ")
+                leia(nota4)
+
+      media = (nota1 + nota2 + nota3 + nota4)/4
+
+            se (media <= 2.9)
+        {
+        escreva("Reprovado")
+            se
+            {
+              (media =>7)
+        escreva("Aprovado")
+            senao
+        escreva("Reprovado")
+            }
+
+        }
+          escreva("   ")
+          escreva("Sua média é: ", media)
+          
+
+  }
+}
